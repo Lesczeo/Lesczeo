@@ -1,5 +1,11 @@
-# Olá! Me chamo Lucas! Como vai? 👋
-## Sou um desenvolvedor backend brasileiro, àvido pela arte da programação!
-- 👀 Tenho interesse por novas tecnologias e conexões.
-- 🌱 Minha primeira experiência de estudos dev foi em 2019. (Uau)
-- ✨ Sinta-se à vontade para perguntar sobre meus repositórios.
+## Oi! Meu nome é Lucas, e sou analista e desenvolvedor de software brasileiro 🇧🇷️
+
+Estudo a tecnologia Git com seriedade, e devido as políticas de termos de uso do GitHub, **optei por manter esse perfil como secundário.** ⚠️
+
+Mas é claro que não posso deixar você sem notícias minhas. Confira minhas atualizações no meu perfil principal:
+
+🤓️ <a href="https://gitlab.com/lucoca" target="_blank">Git principal</a>
+
+Tenho outros contatos também no meu portfólio. Me chame lá para conversar!
+
+📚️ <a href="https://lucoca.vercel.app" target="_blank">Portfólio</a>
